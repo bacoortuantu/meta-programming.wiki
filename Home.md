@@ -5,9 +5,9 @@ Ref:
 * **Macros**:
   - Create your own syntax -> extend your own dream language
   - Happens during compile-time (before the code runs)
-* **Reflection**, has some sub branches:
-  - introspection: the code connect, inspect itself during runtime 
-### Introspection example:
+* **Reflection**, has some sub branches: introspection, self-modification, intercession
+### Introspection:
+the code connect, inspect itself during runtime 
 ```javascript
 const keys =  Object.keys(hero)
 const hero = {
@@ -17,8 +17,9 @@ const hero = {
 keys = Object.keys(hero);
 console.log(keys);
 ```
-  - Self-modification: can change your code during runtime
-### Self-modification example:
+
+### Self-modification:
+can change your code during runtime
 ```javascript
 const hero = {
   health: 100,
@@ -36,8 +37,9 @@ Object.defineProperty(hero, "status", {
 
 console.log(hero.status); // fit like a champ
 ```
-  - Intercession: code can intercept and intervene with itself
-### Intercession example:
+
+### Intercession:
+code can intercept and intervene with itself
 ```javascript
 function grumsySum(a, b) {
   if (a > 5) {
