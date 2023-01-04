@@ -9,6 +9,7 @@ Ref:
         - has some sub branches:
             - instrospection: 
                 - the code connect, inspect itself during runtime 
+### code
                 - Ex: const keys =  Object.keys(hero)
 const hero = {
   name: "Kale",
@@ -16,7 +17,7 @@ const hero = {
 };
 keys = Object.keys(hero);
 console.log(keys);
-
+```
             - Self-modification: 
                 - can change your code during runtime
             - Intercession: 
