@@ -10,7 +10,7 @@ Ref:
             - instrospection: 
                 - the code connect, inspect itself during runtime 
 ### code
-                - Ex: const keys =  Object.keys(hero)
+const keys =  Object.keys(hero)
 const hero = {
   name: "Kale",
   health: 100,
