@@ -53,3 +53,26 @@ console.log(grumsySum(10, 1)); // 11
 console.log(grumsySum(2, 3)); // 0
 console.log(grumsySum(2, 100)); // 0
 ```
+
+### Proxy
+```javascript
+function logAccessToProperties(obj) {
+  return new Proxy(obj, {
+    get(target, key) {
+      console.log(`Accessed key`, key);
+      return Reflect.get(target, key);
+    },
+    set(target, key, value) {
+      console.log(`Updated key`, key, "to", value);
+      return Reflect.set(target, key, value);
+    },
+  });
+}
+const hero = {
+  health: 100,
+};
+const proxy = logAccessToProperties(hero);
+console.log(proxy.health);
+proxy.health = 99;
+console.log(proxy.health);
+```
